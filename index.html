@@ -63,7 +63,7 @@
       .stage-9-16 {
         height: min(96dvh, 960px);
         max-height: 96dvh;
-        width: min(54dvh, 540px);
+        width: calc(min(96dvh, 960px) * 9 / 16) !important;
         max-width: 94vw !important;
         aspect-ratio: 9 / 16;
         border-radius: 28px;
@@ -282,7 +282,7 @@
         inset: 0;
         height: 100%;
         border-radius: 28px;
-        z-index: 60;
+        z-index: 90;
       }
       #lightbox-modal {
         z-index: 70;
@@ -630,7 +630,7 @@
       type="button"
       id="article-scroll-hint"
       onclick="scrollArticleDown()"
-      class="hidden pointer-events-auto fixed sm:absolute right-3 sm:right-auto sm:left-[calc(100%+10px)] bottom-[118px] sm:bottom-auto sm:top-1/2 sm:-translate-y-1/2 z-30 flex flex-col items-center justify-center gap-0.5 px-2.5 py-1.5 rounded-xl bg-[#131c1e]/95 border border-[#8fb3a2]/50 text-[0.64rem] leading-[1.05] font-medium text-[#f4f7f5] shadow-xl backdrop-blur-md hover:border-[#d6cbb8] transition cursor-pointer whitespace-nowrap"
+      class="hidden pointer-events-auto self-end mr-1 mb-1 sm:mr-0 sm:mb-0 sm:absolute sm:left-[calc(100%+10px)] sm:top-1/2 sm:-translate-y-1/2 z-30 flex flex-row sm:flex-col items-center justify-center gap-1 sm:gap-0.5 px-2.5 py-1 sm:py-1.5 rounded-xl bg-[#131c1e]/95 border border-[#8fb3a2]/50 text-[0.64rem] leading-[1.05] font-medium text-[#f4f7f5] shadow-xl backdrop-blur-md hover:border-[#d6cbb8] transition cursor-pointer whitespace-nowrap"
       aria-label="Görgetés lefelé a cikk folytatásához"
     >
       <span>Olvass</span>
