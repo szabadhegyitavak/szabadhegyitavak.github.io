@@ -266,9 +266,10 @@
       <text x="218" y="465" text-anchor="middle" fill="#f4f7f5" fill-opacity="0.9" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-size="11.5">3-as tó</text>
     </svg>
 
-    <header class="absolute top-[4%] left-0 right-0 flex flex-col items-center z-20 pointer-events-none px-4">
-      <h1 class="font-serif text-[1.15rem] sm:text-[1.35rem] leading-tight tracking-wide font-extrabold text-white max-w-[78%] mx-auto drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)] text-center">
-        Szabadhegyi és Adyvárosi tavak
+    <header class="absolute top-[3.5%] left-0 right-0 flex flex-col items-center z-20 pointer-events-none px-4">
+      <h1 class="font-serif text-[1.15rem] sm:text-[1.35rem] leading-tight tracking-wide font-extrabold text-white max-w-[85%] mx-auto drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)] text-center">
+        <span class="block">Szabadhegyi és Adyvárosi</span>
+        <span class="block">Tavak Világa</span>
       </h1>
     </header>
 
@@ -304,7 +305,7 @@
     </button>
 
     <div class="absolute bottom-[78px] left-1/2 -translate-x-1/2 w-[92%] max-w-[385px] flex flex-col items-center gap-2 z-20">
-      <div class="flex items-center justify-center gap-2 w-full">
+      <div class="flex flex-col items-center justify-center gap-2 w-full">
         <button
           type="button"
           onclick="openFeedModal()"
@@ -343,9 +344,9 @@
   <!-- 2. Kategória / Friss bejegyzések lista modal (#feed-modal, z-50) -->
   <div id="feed-modal" class="fixed inset-0 z-50 hidden h-[100dvh] bg-[#06090a]/65 backdrop-blur-md flex items-center justify-center p-3 pt-4 pb-20" onclick="handleBackdropClick(event, closeFeedModal)">
     <div class="w-full max-w-lg max-h-full flex flex-col rounded-2xl bg-[#0b1112]/92 border border-white/15 shadow-2xl overflow-hidden">
-      <div class="flex items-center justify-between px-5 py-4 border-b border-white/10 shrink-0">
-        <h2 id="feed-title" class="font-serif text-2xl font-semibold text-[#f4f7f5]">Friss bejegyzések</h2>
-        <button type="button" onclick="closeFeedModal()" aria-label="Bezárás" class="w-9 h-9 rounded-full bg-[#131c1e] border border-white/15 flex items-center justify-center text-[#f4f7f5] text-lg hover:border-[#d6cbb8] transition cursor-pointer">×</button>
+      <div class="relative flex items-center justify-center px-12 py-4 border-b border-white/10 shrink-0">
+        <h2 id="feed-title" class="font-serif text-2xl font-semibold text-[#f4f7f5] text-center leading-tight">Friss bejegyzések</h2>
+        <button type="button" onclick="closeFeedModal()" aria-label="Bezárás" class="absolute right-4 w-9 h-9 rounded-full bg-[#131c1e] border border-white/15 flex items-center justify-center text-[#f4f7f5] text-lg hover:border-[#d6cbb8] transition cursor-pointer">×</button>
       </div>
       <div id="feed-list" class="flex-1 overflow-y-auto custom-scroll p-4 pb-6 flex flex-col gap-3"></div>
     </div>
@@ -752,9 +753,9 @@
       document.getElementById('article-modal').classList.add('hidden');
       setLightboxOpen(false);
       const names = {
-        mult: 'Múlt — Adyvárosi tó története',
-        jelen: 'Jelen — Szabadhegyi 2-es tó napló',
-        jovo: 'Jövő — Szabadhegyi 3-as tó tervek'
+        mult: 'Tavaink története',
+        jelen: 'Terepi napló',
+        jovo: 'Közös terveink'
       };
       document.getElementById('feed-title').textContent = names[cat] || 'Friss bejegyzések';
       const filtered = POSTS.filter(p => p.category === cat);
