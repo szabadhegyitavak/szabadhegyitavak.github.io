@@ -1,0 +1,27 @@
+{
+  "id": "jelen-hosszu-teszt-2026",
+  "category": "jelen",
+  "badge": "JELEN",
+  "date": "2026-12-29",
+  "title": "Hosszú terepi tesztcikk: Hattyúcsaládok, vízminőség és 7 fotós galéria a Szabadhegyi tavakon",
+  "source": "Szabadhegyi Tavakért Közösen — Terepi archívum",
+  "sourceUrl": "https://facebook.com/groups/szabadhegyitavak",
+  "images": [
+    "kepek/hatter.jpg",
+    "https://placehold.co/1200x800/131c1e/8fb3a2?text=Szabadhegyi+2-es+to+1",
+    "https://placehold.co/1200x800/131c1e/d6cbb8?text=C39C+es+C81A+hattyupar+2",
+    "https://placehold.co/1200x800/131c1e/8fb3a2?text=Nadas+es+partiszakasz+3",
+    "https://placehold.co/1200x800/131c1e/d6cbb8?text=Szurke+gem+a+sekelyvizben+4",
+    "https://placehold.co/1200x800/131c1e/8fb3a2?text=Levegoztetes+es+vizminoseg+5",
+    "https://placehold.co/1200x800/131c1e/d6cbb8?text=Alkonyati+panorama+6"
+  ],
+  "body": [
+    "Ez a bejegyzés kifejezetten a hosszabb cikk-nézet, az olvasásjelző csík, az „Olvass tovább” gomb viselkedésének és a 7 képes galéria (előnézeti +6 jelvény, miniatűrsáv, teljes képernyős nagyító) éles tesztelésére készült.",
+    "A Szabadhegyi 2-es, Szabadhegyi 3-as és Adyvárosi tavak mentén végzett bejárások során különösen fontos volt, hogy ne csak egy-egy pillanatképet rögzítsünk, hanem az évszakok közötti átmeneteket is. A kora tavaszi fagyok után a part menti nádas még alig mutatott életjeleket, de a nyílt vízen már megjelentek az első áttelelő és átvonuló vízimadarak.",
+    "A 2026-os szezonban a C39C jelű hím és a C81A jelű nőstény bütykös hattyú mozgását kiemelt figyelemmel követtük. A fészkelőhely kiválasztásánál a szélvédett, sűrűbb növényzettel szegélyezett partszakaszok bizonyultak a legstabilabbnak, ahol a szülők a kotlás teljes ideje alatt összehangoltan őrizték a területet.",
+    "Május elejére a nyolc fióka már aktívan követte a szülőket a nyíltabb vízterületeken is. Ilyenkor a legnagyobb kockázatot a nem megfelelő etetés, a vízre dobott hulladék és a hirtelen kutyás vagy kerékpáros megközelítés jelenti, ezért a helyi tájékoztatás szerepe legalább akkora, mint a műszaki beavatkozásoké.",
+    "A nyári hőhullámok idején a sekélyebb öblökben gyorsabban romlik az oldott oxigénszint, ami az algásodás mellett a halállományra és a vízi gerinctelenekre is terhelést ró. A szakmai egyeztetések során visszatérő téma volt a célzott levegőztetés, a rendszeres mintavétel és az iszaposodás ütemének nyomon követése.",
+    "Ősszel és tél elején a fókusz áttevődik a felkészülésre: a parti sétányok állapotának dokumentálására, a vízi madarak faj- és egyedszámának rögzítésére, valamint arra, hogy a közösségi csatornákon (Facebook, TikTok, YouTube) közérthető, forrásolt összefoglalók jelenjenek meg.",
+    "Ha a cikk alján a Forrás doboz is tisztán olvasható, a görgetés végén eltűnik az „Olvass tovább” mutató, és a galériában mind a 7 kép lapozható a miniatűrsávból és a nagyítóból is, akkor a nézet élesben is hozza a várt működést."
+  ]
+}
