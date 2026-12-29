@@ -61,20 +61,20 @@
 
     @media (min-width: 450px) {
       .stage-9-16 {
-        width: auto;
-        max-width: min(94vw, 480px);
-        height: min(92dvh, 820px);
-        max-height: 92dvh;
+        width: min(95vw, 540px);
+        max-width: min(95vw, 540px);
+        height: min(96dvh, 960px);
+        max-height: 96dvh;
         aspect-ratio: 9 / 16;
         border-radius: 28px;
         border: 1px solid rgba(255, 255, 255, 0.08);
       }
       .map-btn {
-        min-width: 112px;
-        padding: 0.52rem 0.82rem;
+        min-width: 118px;
+        padding: 0.56rem 0.88rem;
       }
       .map-btn .text-\[0\.82rem\] {
-        font-size: 0.9rem;
+        font-size: 0.94rem;
       }
     }
 
@@ -222,6 +222,18 @@
     .custom-scroll::-webkit-scrollbar-thumb {
       background-color: #8fb3a2;
       border-radius: 9999px;
+    }
+    .custom-scroll::-webkit-scrollbar:horizontal,
+    #article-scroll-area::-webkit-scrollbar:horizontal {
+      display: none;
+      height: 0;
+    }
+    #article-scroll-area {
+      overflow-x: clip !important;
+      max-width: 100%;
+    }
+    #article-scroll-area > * {
+      max-width: 100%;
     }
 
     @media (min-width: 450px) {
@@ -420,7 +432,7 @@
         <div id="reading-progress" class="h-full w-0 bg-gradient-to-r from-[#d6cbb8] to-[#8fb3a2] transition-[width] duration-75"></div>
       </div>
 
-      <div id="article-scroll-area" class="relative flex-1 overflow-y-auto overflow-x-hidden custom-scroll px-4 sm:px-6 py-4 pb-14">
+      <div id="article-scroll-area" class="relative flex-1 overflow-y-auto overflow-x-clip custom-scroll px-4 sm:px-6 py-4 pb-14">
         <h2 id="article-title" class="font-serif text-2xl sm:text-3xl font-semibold leading-tight text-[#f4f7f5] mb-4"></h2>
 
         <div class="grid grid-cols-2 gap-3 items-stretch mb-2 min-w-0">
