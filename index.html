@@ -512,9 +512,9 @@
   </div>
 
   <!-- Kicsi kétsoros copyright link a jobb alsó sarokban (relatív admin/index.html útvonallal) -->
-  <footer class="fixed bottom-2 right-2.5 z-[110] text-right leading-[1.15] text-[0.58rem] text-[#94a3b8]/85 hover:text-[#f1f5f9] transition">
+  <footer class="fixed bottom-2 right-2.5 z-[110] text-right leading-[1.15] text-[0.58rem] text-[#f4f7f5]/95 hover:text-white drop-shadow-[0_1px_3px_rgba(0,0,0,0.85)] transition">
     <a href="./admin/index.html" title="Adminisztráció" class="block cursor-pointer">
-      <span class="block">© Szabadhegyi tavak -</span>
+      <span class="block">© Szabadhegyi Tavak</span>
       <span class="block">Medve Attila Brúnó</span>
     </a>
   </footer>
@@ -547,9 +547,7 @@
       const category = ['mult', 'jelen', 'jovo'].includes(raw.category) ? raw.category : 'jelen';
       const bodyArr = Array.isArray(raw.body)
         ? raw.body.map(p => String(p).trim()).filter(Boolean)
-        : String(raw.body ?? '').split(/?
-\s*?
-/).map(p => p.trim()).filter(Boolean);
+        : String(raw.body ?? '').split(/\r?\n\s*\r?\n/).map(p => p.trim()).filter(Boolean);
       const imgs = Array.isArray(raw.images)
         ? raw.images.map(item => (typeof item === 'string' ? item : item && item.image)).map(sanitizeUrl).filter(Boolean)
         : [];
