@@ -61,11 +61,11 @@
 
     @media (min-width: 450px) {
       .stage-9-16 {
-        width: min(96vw, 560px);
-        max-width: 560px;
         height: min(96dvh, 980px);
         max-height: 96dvh;
-        aspect-ratio: 9 / 16;
+        width: auto;
+        max-width: 96vw;
+        aspect-ratio: 9 / 19.5;
         border-radius: 28px;
         border: 1px solid rgba(255, 255, 255, 0.08);
       }
@@ -430,7 +430,7 @@
 
 
 
-      <div id="article-scroll-area" class="relative flex-1 overflow-y-auto overflow-x-clip custom-scroll px-4 sm:px-6 py-4 pb-6">
+      <div id="article-scroll-area" class="relative flex-1 overflow-y-auto overflow-x-clip custom-scroll px-5 py-4 pb-6">
         <h2 id="article-title" class="font-serif text-2xl sm:text-3xl font-semibold leading-tight text-[#f4f7f5] mb-4"></h2>
 
         <div class="grid grid-cols-2 gap-3 items-stretch mb-2 min-w-0">
@@ -446,7 +446,7 @@
         </div>
         <p class="text-[0.72rem] text-center text-[#f4f7f5]/55 mb-5">Kattints bármelyik képre a teljes képernyős galéria megnyitásához.</p>
 
-        <div id="article-body" class="space-y-4 text-[0.94rem] leading-relaxed text-[#f4f7f5]/90"></div>
+        <div id="article-body" class="space-y-4 text-[0.94rem] leading-relaxed text-[#f4f7f5]/90 text-left break-words"></div>
 
         <div id="article-source-box" class="hidden mt-6 p-3.5 rounded-xl bg-[#131c1e] border border-[#d6cbb8]/25 text-xs text-[#f4f7f5]/85">
           <span class="font-semibold text-[#d6cbb8]">Forrás: </span>
@@ -594,7 +594,7 @@
       type="button"
       id="article-scroll-hint"
       onclick="scrollArticleDown()"
-      class="hidden pointer-events-auto absolute left-[calc(100%+8px)] bottom-[18px] z-30 flex flex-col items-center justify-center gap-0.5 px-2 py-1.5 rounded-xl bg-[#131c1e]/95 border border-[#8fb3a2]/45 text-[0.58rem] leading-[1.05] font-medium text-[#f4f7f5] shadow-xl backdrop-blur-md hover:border-[#d6cbb8] transition cursor-pointer whitespace-nowrap"
+      class="hidden pointer-events-auto absolute left-[calc(100%+6px)] -top-[30px] z-30 flex flex-col items-center justify-center gap-0.5 px-2.5 py-1.5 rounded-xl bg-[#131c1e]/95 border border-[#8fb3a2]/50 text-[0.64rem] leading-[1.05] font-medium text-[#f4f7f5] shadow-xl backdrop-blur-md hover:border-[#d6cbb8] transition cursor-pointer whitespace-nowrap"
       aria-label="Görgetés lefelé a cikk folytatásához"
     >
       <span>Olvass</span>
